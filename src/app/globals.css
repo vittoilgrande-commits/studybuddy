@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f1eb;
+  --foreground: #171611;
+  --card: #fffaf5;
+  --card-foreground: #171611;
+  --popover: #ffffff;
+  --popover-foreground: #171611;
+  --primary: #7c5cff;
+  --primary-foreground: #ffffff;
+  --secondary: #eee3ff;
+  --secondary-foreground: #202218;
+  --muted: #eef0e9;
+  --muted-foreground: #65685b;
+  --accent: #54c98b;
+  --accent-foreground: #0f2f21;
+  --destructive: #be123c;
+  --destructive-foreground: #fff7f8;
+  --border: #e4d9cf;
+  --input: #e4d9cf;
+  --ring: #7c5cff;
+  --radius: 1rem;
+  --study-cream: #f7f1eb;
+  --study-sand: #efe4d9;
+  --study-lavender: #eee3ff;
+  --study-purple: #7c5cff;
+  --study-green: #54c98b;
+  --study-shadow: 0 24px 70px rgba(75, 57, 42, 0.14);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: "Inter", "Inter Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Roboto Mono", "Roboto Mono Fallback", ui-monospace, monospace;
+}
+
+.dark {
+  --background: #10130f;
+  --foreground: #f4f5ed;
+  --card: #171b15;
+  --card-foreground: #f4f5ed;
+  --popover: #171b15;
+  --popover-foreground: #f4f5ed;
+  --primary: #5eead4;
+  --primary-foreground: #062f2b;
+  --secondary: #252c22;
+  --secondary-foreground: #edf1e7;
+  --muted: #20271e;
+  --muted-foreground: #a9b0a0;
+  --accent: #fb923c;
+  --accent-foreground: #2f1307;
+  --destructive: #fb7185;
+  --destructive-foreground: #330711;
+  --border: #30382d;
+  --input: #30382d;
+  --ring: #5eead4;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  letter-spacing: 0;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+* {
+  border-color: var(--border);
+}
+
+::selection {
+  background: color-mix(in oklab, var(--primary) 30%, transparent);
+}
